@@ -1,0 +1,17 @@
+@model RegisterModel
+
+<form asp-action="Register">
+    <div>
+        <label for="Email">Email</label>
+        <input type="email" id="Email" name="Email" required />
+    </div>
+    <div>
+        <label for="Password">Password</label>
+        <input type="password" id="Password" name="Password" required />
+    </div>
+    <div>
+        <label for="City">City</label>
+        <input type="text" id="City" name="City" required />
+    </div>
+    <button type="submit">Register</button>
+</form>

@@ -1,0 +1,9 @@
+@model IEnumerable<Microsoft.AspNetCore.Identity.IdentityUser>
+
+<h2>User Management</h2>
+<ul>
+    @foreach (var user in Model)
+    {
+        <li>@user.Email</li>
+    }
+</ul>
